@@ -157,10 +157,10 @@ async function handleRegister() {
           {{ tip }}
         </p>
 
-        <p class="relative z-10 mt-5 text-center text-sm text-[#78786C]">
+        <!-- <p class="relative z-10 mt-5 text-center text-sm text-[#78786C]">
           默认启用前端演示模式。
           <span class="text-[#4A4A40] font-semibold">接后端时设置 VITE_USE_MOCK=false。</span>
-        </p>
+        </p> -->
       </article>
     </div>
   </PageFrame>
