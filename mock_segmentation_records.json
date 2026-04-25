@@ -1,0 +1,142 @@
+[
+  {
+    "segmentation_id": 1777037882692001,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec795339f01_279_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7954decfe_279_test_1__mask.png",
+    "created_at": "2026-04-25T16:20:37+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692002,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7937efaad_364_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7938a7219_364_test_1__mask.png",
+    "created_at": "2026-04-25T16:20:08+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692003,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec79215134e_785_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec79222650e_785_test_1__mask.png",
+    "created_at": "2026-04-25T16:19:46+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692004,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec791939ce6_1057_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec791a0274f_1057_test_1__mask.png",
+    "created_at": "2026-04-25T16:19:38+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692005,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7909ed5d1_287_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec790ab8c3d_287_test_1__mask.png",
+    "created_at": "2026-04-25T16:19:22+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692006,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78f4047eb_266_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78f4c7642_266_test_1__mask.png",
+    "created_at": "2026-04-25T16:19:00+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692007,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78dddca7b_449_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78dfc768a_449_test_1__mask.png",
+    "created_at": "2026-04-25T16:18:39+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692008,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78bb3e335_1212_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78bc01428_1212_test_1__mask.png",
+    "created_at": "2026-04-25T16:18:04+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692009,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec789fe7918_264_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78a21da26_264_test_1__mask.png",
+    "created_at": "2026-04-25T16:17:38+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692010,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7891ec130_631_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7893c6558_631_test_1__mask.png",
+    "created_at": "2026-04-25T16:17:23+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692011,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec787f9ea5c_1349_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec788099876_1349_test_1__mask.png",
+    "created_at": "2026-04-25T16:17:04+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692012,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec786b75718_634_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec786c6a2a0_634_test_1__mask.png",
+    "created_at": "2026-04-25T16:16:44+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692013,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7853b0acb_376_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78546f833_376_test_1__mask.png",
+    "created_at": "2026-04-25T16:16:20+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692014,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7831e8aa3_914_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec783a5fb7d_914_test_1__mask.png",
+    "created_at": "2026-04-25T16:15:54+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692015,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78083fde8_1337_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7809b8b8f_1337_test_1__mask.png",
+    "created_at": "2026-04-25T16:15:05+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692016,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77edd58f6_894_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77eea8ec6_894_test_1__mask.png",
+    "created_at": "2026-04-25T16:14:38+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692017,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77e8283c5_218_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77e9266df_218_test_1__mask.png",
+    "created_at": "2026-04-25T16:14:33+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692018,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77cea44dd_938_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77cf6370b_938_test_1__mask.png",
+    "created_at": "2026-04-25T16:14:07+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692019,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77bad10ce_572_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77bb929d2_572_test_1__mask.png",
+    "created_at": "2026-04-25T16:13:47+08:00"
+  },
+  {
+    "segmentation_id": 1777037882692020,
+    "user_id": 1777037881692,
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77a69821e_705_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77a80609e_705_test_1__mask.png",
+    "created_at": "2026-04-25T16:13:28+08:00"
+  }
+]

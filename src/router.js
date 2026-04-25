@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import ChestAuth from './pages/ChestAuth.vue'
 import ChestClassification from './pages/ChestClassification.vue'
+import ChestClassificationResult from './pages/ChestClassificationResult.vue'
 import ChestSegmentation from './pages/ChestSegmentation.vue'
 import ChestReport from './pages/ChestReport.vue'
 import ChestRecords from './pages/ChestRecords.vue'
@@ -31,6 +32,10 @@ const router = createRouter({
     {
       path: '/classification',
       component: ChestClassification
+    },
+    {
+      path: '/classresult',
+      component: ChestClassificationResult
     },
     {
       path: '/segmentation',

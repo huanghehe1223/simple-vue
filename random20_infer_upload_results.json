@@ -1,0 +1,162 @@
+[
+  {
+    "image_path": "/root/data/dataset/test/Normal/efd664f2-0666-4422-9408-3ea22c3e2e34.png",
+    "final_result": "Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8dfab86ad_efd664f2-0666-4422-9408-3ea22c3e2e34.png",
+    "lung_opacity_prob": 0.010650634765625,
+    "nlo_nn_prob": 0.054412841796875,
+    "normal_prob": 0.93505859375
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/bc41e91e-506d-4ff9-8dba-3fd085f38491.png",
+    "final_result": "Lung_Opacity",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8dfcc0ec4_bc41e91e-506d-4ff9-8dba-3fd085f38491.png",
+    "lung_opacity_prob": 0.78369140625,
+    "nlo_nn_prob": 0.212646484375,
+    "normal_prob": 0.0035247802734375
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/3496cccd-1600-4ae9-920f-a5bf7919801c.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e038dcf6_3496cccd-1600-4ae9-920f-a5bf7919801c.png",
+    "lung_opacity_prob": 0.272216796875,
+    "nlo_nn_prob": 0.70556640625,
+    "normal_prob": 0.0224151611328125
+  },
+  {
+    "image_path": "/root/data/dataset/test/No_Lung_Opacity_Not_Normal/7e53eeaf-4aa1-4e00-bf67-99261c5e7244.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e075a995_7e53eeaf-4aa1-4e00-bf67-99261c5e7244.png",
+    "lung_opacity_prob": 0.40185546875,
+    "nlo_nn_prob": 0.59375,
+    "normal_prob": 0.00453948974609375
+  },
+  {
+    "image_path": "/root/data/dataset/test/No_Lung_Opacity_Not_Normal/6b9f7b91-8530-45e3-be03-e2f2c0b0a708.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e0c8bb58_6b9f7b91-8530-45e3-be03-e2f2c0b0a708.png",
+    "lung_opacity_prob": 0.0911865234375,
+    "nlo_nn_prob": 0.693359375,
+    "normal_prob": 0.2154541015625
+  },
+  {
+    "image_path": "/root/data/dataset/test/No_Lung_Opacity_Not_Normal/5c3fe0d9-79e6-4f7a-8d31-f0747cfc28b3.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e0e99ba5_5c3fe0d9-79e6-4f7a-8d31-f0747cfc28b3.png",
+    "lung_opacity_prob": 0.1268310546875,
+    "nlo_nn_prob": 0.77001953125,
+    "normal_prob": 0.10302734375
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/f1509076-069b-449d-b659-4ae16300db31.png",
+    "final_result": "Lung_Opacity",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e109972f_f1509076-069b-449d-b659-4ae16300db31.png",
+    "lung_opacity_prob": 0.91748046875,
+    "nlo_nn_prob": 0.0809326171875,
+    "normal_prob": 0.0013399124145507812
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/b602ef86-f1c6-456e-afab-5ec2839be879.png",
+    "final_result": "Lung_Opacity",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e129c6f4_b602ef86-f1c6-456e-afab-5ec2839be879.png",
+    "lung_opacity_prob": 0.91748046875,
+    "nlo_nn_prob": 0.0767822265625,
+    "normal_prob": 0.005596160888671875
+  },
+  {
+    "image_path": "/root/data/dataset/test/Normal/892350c2-ef10-4145-95cc-4c5a248b4239.png",
+    "final_result": "Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e17c65b6_892350c2-ef10-4145-95cc-4c5a248b4239.png",
+    "lung_opacity_prob": 0.0279388427734375,
+    "nlo_nn_prob": 0.10284423828125,
+    "normal_prob": 0.869140625
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/a4a5cd1a-bd42-42e2-89f9-b1617da60a68.png",
+    "final_result": "Lung_Opacity",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e1c8815e_a4a5cd1a-bd42-42e2-89f9-b1617da60a68.png",
+    "lung_opacity_prob": 0.82373046875,
+    "nlo_nn_prob": 0.1695556640625,
+    "normal_prob": 0.006580352783203125
+  },
+  {
+    "image_path": "/root/data/dataset/test/Normal/b94ef581-b098-4fa2-909f-96f22d6fd446.png",
+    "final_result": "Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e2737629_b94ef581-b098-4fa2-909f-96f22d6fd446.png",
+    "lung_opacity_prob": 0.042633056640625,
+    "nlo_nn_prob": 0.259521484375,
+    "normal_prob": 0.69775390625
+  },
+  {
+    "image_path": "/root/data/dataset/test/No_Lung_Opacity_Not_Normal/f6e78734-eed1-449e-9929-ec8ebd157f3a.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e29284d0_f6e78734-eed1-449e-9929-ec8ebd157f3a.png",
+    "lung_opacity_prob": 0.4580078125,
+    "nlo_nn_prob": 0.52392578125,
+    "normal_prob": 0.017913818359375
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/3a9196af-16e0-4a6a-95e4-426614770eb2.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e344b252_3a9196af-16e0-4a6a-95e4-426614770eb2.png",
+    "lung_opacity_prob": 0.1470947265625,
+    "nlo_nn_prob": 0.830078125,
+    "normal_prob": 0.0229949951171875
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/3874e3f6-0c79-4fc1-a874-1d761e475e53.png",
+    "final_result": "Lung_Opacity",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e367fa7e_3874e3f6-0c79-4fc1-a874-1d761e475e53.png",
+    "lung_opacity_prob": 0.88232421875,
+    "nlo_nn_prob": 0.1148681640625,
+    "normal_prob": 0.0025386810302734375
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/aef45568-9947-4c75-83d8-3643210d9c3b.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e3f4121b_aef45568-9947-4c75-83d8-3643210d9c3b.png",
+    "lung_opacity_prob": 0.1756591796875,
+    "nlo_nn_prob": 0.759765625,
+    "normal_prob": 0.06475830078125
+  },
+  {
+    "image_path": "/root/data/dataset/test/No_Lung_Opacity_Not_Normal/56d168ff-de0f-471d-920f-d5323649a098.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e45dc315_56d168ff-de0f-471d-920f-d5323649a098.png",
+    "lung_opacity_prob": 0.0271453857421875,
+    "nlo_nn_prob": 0.96728515625,
+    "normal_prob": 0.0055084228515625
+  },
+  {
+    "image_path": "/root/data/dataset/test/No_Lung_Opacity_Not_Normal/6520e11d-e078-498a-9aa2-599eaab152ba.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e48960a3_6520e11d-e078-498a-9aa2-599eaab152ba.png",
+    "lung_opacity_prob": 0.144775390625,
+    "nlo_nn_prob": 0.498779296875,
+    "normal_prob": 0.3564453125
+  },
+  {
+    "image_path": "/root/data/dataset/test/Normal/6067a125-b3e5-4723-bc09-0d502ade3894.png",
+    "final_result": "Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e4b50e43_6067a125-b3e5-4723-bc09-0d502ade3894.png",
+    "lung_opacity_prob": 0.01080322265625,
+    "nlo_nn_prob": 0.03570556640625,
+    "normal_prob": 0.95361328125
+  },
+  {
+    "image_path": "/root/data/dataset/test/Normal/c632eba6-2a71-47ce-b2f5-0e5f03b60ea2.png",
+    "final_result": "Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e4e4b091_c632eba6-2a71-47ce-b2f5-0e5f03b60ea2.png",
+    "lung_opacity_prob": 0.040557861328125,
+    "nlo_nn_prob": 0.127685546875,
+    "normal_prob": 0.83154296875
+  },
+  {
+    "image_path": "/root/data/dataset/test/Lung_Opacity/35a9fe12-15e7-46d5-9095-529d5298ca70.png",
+    "final_result": "No_Lung_Opacity_Not_Normal",
+    "image_url": "https://file.upchh.cn/uploads/cxr-class/69eb8e51272ce_35a9fe12-15e7-46d5-9095-529d5298ca70.png",
+    "lung_opacity_prob": 0.1370849609375,
+    "nlo_nn_prob": 0.8232421875,
+    "normal_prob": 0.039825439453125
+  }
+]

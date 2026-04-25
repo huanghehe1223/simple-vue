@@ -1,0 +1,142 @@
+[
+  {
+    "created_at": "2026-04-25T16:13:28.149Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77a69821e_705_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77a80609e_705_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/705_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/705_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:13:47.725Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77bad10ce_572_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77bb929d2_572_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/572_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/572_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:14:07.530Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77cea44dd_938_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77cf6370b_938_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/938_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/938_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:14:33.272Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77e8283c5_218_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77e9266df_218_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/218_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/218_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:14:38.870Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77edd58f6_894_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec77eea8ec6_894_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/894_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/894_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:15:05.879Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78083fde8_1337_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7809b8b8f_1337_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/1337_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/1337_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:15:54.571Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7831e8aa3_914_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec783a5fb7d_914_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/914_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/914_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:16:20.578Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7853b0acb_376_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78546f833_376_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/376_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/376_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:16:44.561Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec786b75718_634_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec786c6a2a0_634_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/634_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/634_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:17:04.748Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec787f9ea5c_1349_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec788099876_1349_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/1349_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/1349_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:17:23.937Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7891ec130_631_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7893c6558_631_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/631_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/631_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:17:38.268Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec789fe7918_264_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78a21da26_264_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/264_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/264_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:18:04.122Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78bb3e335_1212_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78bc01428_1212_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/1212_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/1212_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:18:39.993Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78dddca7b_449_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78dfc768a_449_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/449_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/449_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:19:00.960Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78f4047eb_266_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec78f4c7642_266_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/266_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/266_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:19:22.878Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7909ed5d1_287_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec790ab8c3d_287_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/287_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/287_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:19:38.133Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec791939ce6_1057_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec791a0274f_1057_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/1057_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/1057_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:19:46.334Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec79215134e_785_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec79222650e_785_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/785_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/785_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:20:08.805Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7937efaad_364_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7938a7219_364_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/364_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/364_test_1__mask.png"
+  },
+  {
+    "created_at": "2026-04-25T16:20:37.038Z",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec795339f01_279_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7954decfe_279_test_1__mask.png",
+    "image_path": "/kaggle/working/segment/dataset/test/images/279_test_1_.png",
+    "output_path": "/kaggle/working/segment/output_mask/279_test_1__mask.png"
+  }
+]

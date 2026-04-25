@@ -120,6 +120,12 @@ const pieGradient = computed(() => {
   return `conic-gradient(${slices.join(', ')})`;
 });
 
+const pieCoreLabel = computed(() => {
+  if (!result.value?.final_result) return '';
+  if (result.value.final_result === 'No_Lung_Opacity_Not_Normal') return 'NLONN';
+  return result.value.final_result;
+});
+
 function asPercent(value) {
   if (typeof value !== 'number') return '--';
   return `${(value * 100).toFixed(2)}%`;
@@ -165,7 +171,7 @@ function asPercent(value) {
           <div class="mt-4 grid md:grid-cols-[12rem_1fr] gap-4 items-center">
             <div class="pie-chart-wrap" aria-label="分类结果饼状图">
               <div class="pie-chart" :style="{ background: pieGradient }"></div>
-              <div class="pie-chart-core">{{ result.final_result }}</div>
+              <div class="pie-chart-core">{{ pieCoreLabel }}</div>
             </div>
 
             <div class="grid gap-2">
