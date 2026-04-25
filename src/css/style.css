@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Roboto+Mono&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..800&family=Nunito:wght@400;500;600;700;800&display=swap');
 
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
@@ -8,3 +8,402 @@
 @import 'additional-styles/theme.css';
 
 @import 'tailwindcss/utilities';
+
+:root {
+	--background: #fdfcf8;
+	--foreground: #2c2c24;
+	--primary: #5d7052;
+	--primary-foreground: #f3f4f1;
+	--secondary: #c18c5d;
+	--secondary-foreground: #ffffff;
+	--accent: #e6dccd;
+	--accent-foreground: #4a4a40;
+	--muted: #f0ebe5;
+	--muted-foreground: #78786c;
+	--border: #ded8cf;
+	--destructive: #a85448;
+	--card: #fefefa;
+	--font-heading: 'Fraunces', serif;
+	--font-body: 'Nunito', sans-serif;
+	--shadow-soft: 0 4px 20px -2px rgba(93, 112, 82, 0.15);
+	--shadow-float: 0 10px 40px -10px rgba(193, 140, 93, 0.2);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+	min-height: 100%;
+}
+
+html {
+	background: var(--background);
+}
+
+body {
+	margin: 0;
+	color: var(--foreground);
+	background: radial-gradient(circle at 8% 12%, rgba(230, 220, 205, 0.42), transparent 36%),
+		radial-gradient(circle at 88% 6%, rgba(193, 140, 93, 0.16), transparent 32%),
+		radial-gradient(circle at 48% 92%, rgba(93, 112, 82, 0.2), transparent 34%),
+		var(--background);
+	font-family: var(--font-body);
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+}
+
+body::before {
+	content: '';
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	z-index: 1;
+	opacity: 0.035;
+	mix-blend-mode: multiply;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='1.2' numOctaves='2' stitchTiles='stitch' type='fractalNoise'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.8'/%3E%3C/svg%3E");
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--font-heading);
+	font-weight: 700;
+	letter-spacing: 0.01em;
+}
+
+a {
+	color: inherit;
+}
+
+.chest-app {
+	position: relative;
+	z-index: 2;
+	min-height: 100vh;
+}
+
+.organic-blob {
+	position: absolute;
+	filter: blur(58px);
+	opacity: 0.42;
+	pointer-events: none;
+}
+
+.organic-blob-a {
+	border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+	background: rgba(93, 112, 82, 0.36);
+}
+
+.organic-blob-b {
+	border-radius: 36% 64% 58% 42% / 56% 34% 66% 44%;
+	background: rgba(193, 140, 93, 0.34);
+}
+
+.organic-card {
+	background: var(--card);
+	border: 1px solid rgba(222, 216, 207, 0.65);
+	box-shadow: var(--shadow-soft);
+	border-radius: 1.5rem;
+}
+
+.organic-card-variant {
+	border-radius: 1.5rem 2.25rem 1.75rem 2rem;
+}
+
+.organic-pill-nav {
+	backdrop-filter: blur(12px);
+	background: rgba(255, 255, 255, 0.72);
+	border: 1px solid rgba(222, 216, 207, 0.8);
+	box-shadow: 0 10px 28px -12px rgba(93, 112, 82, 0.28);
+	border-radius: 999px;
+}
+
+.organic-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 999px;
+	height: 3rem;
+	padding: 0 2rem;
+	font-weight: 700;
+	border: 1px solid transparent;
+	transition: all 300ms ease;
+}
+
+.organic-btn:active {
+	transform: scale(0.95);
+}
+
+.organic-btn-primary {
+	color: var(--primary-foreground);
+	background: var(--primary);
+	box-shadow: var(--shadow-soft);
+}
+
+.organic-btn-primary:hover {
+	transform: translateY(-1px) scale(1.03);
+	box-shadow: 0 6px 24px -4px rgba(93, 112, 82, 0.25);
+}
+
+.organic-btn-outline {
+	border-color: var(--secondary);
+	color: var(--secondary);
+	background: transparent;
+}
+
+.organic-btn-outline:hover {
+	background: rgba(193, 140, 93, 0.08);
+	transform: translateY(-1px) scale(1.02);
+}
+
+.organic-input,
+.organic-file,
+.organic-textarea {
+	width: 100%;
+	border-radius: 999px;
+	border: 1px solid var(--border);
+	background: rgba(255, 255, 255, 0.56);
+	color: var(--foreground);
+	min-height: 3rem;
+	padding: 0.75rem 1rem;
+	outline: none;
+	transition: all 240ms ease;
+}
+
+.organic-textarea {
+	border-radius: 1.5rem;
+	min-height: 7rem;
+}
+
+.organic-input:focus,
+.organic-file:focus,
+.organic-textarea:focus {
+	border-color: rgba(93, 112, 82, 0.6);
+	box-shadow: 0 0 0 3px rgba(93, 112, 82, 0.2);
+}
+
+.organic-link {
+	color: var(--primary);
+	font-weight: 700;
+}
+
+.organic-link:hover {
+	text-decoration: underline;
+}
+
+.organic-tag {
+	display: inline-flex;
+	align-items: center;
+	border-radius: 999px;
+	padding: 0.35rem 0.75rem;
+	background: rgba(230, 220, 205, 0.6);
+	color: var(--accent-foreground);
+	font-size: 0.85rem;
+	font-weight: 700;
+}
+
+.organic-grid {
+	display: grid;
+	gap: 1.5rem;
+}
+
+.organic-section {
+	position: relative;
+	padding: 7rem 1rem 4rem;
+}
+
+.organic-asym-1 {
+	border-radius: 1.5rem 2.5rem 1.5rem 2.1rem;
+}
+
+.organic-asym-2 {
+	border-radius: 2.5rem 1.5rem 2rem 1.5rem;
+}
+
+.organic-asym-3 {
+	border-radius: 2rem 1.5rem 2.4rem 1.5rem;
+}
+
+.organic-mask-image {
+	border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+	overflow: hidden;
+}
+
+.organic-surface {
+	background: linear-gradient(145deg, rgba(240, 235, 229, 0.42), rgba(255, 255, 255, 0.7));
+}
+
+.image-preview-shell {
+	border-radius: 1.25rem;
+	border: 1px solid rgba(222, 216, 207, 0.8);
+	background: rgba(240, 235, 229, 0.54);
+}
+
+.image-preview-canvas {
+	border-radius: 1rem;
+	border: 1px solid rgba(222, 216, 207, 0.72);
+	background:
+		linear-gradient(0deg, rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.84)),
+		repeating-linear-gradient(
+			45deg,
+			rgba(230, 220, 205, 0.22),
+			rgba(230, 220, 205, 0.22) 10px,
+			rgba(255, 255, 255, 0.2) 10px,
+			rgba(255, 255, 255, 0.2) 20px
+		);
+	display: grid;
+	place-items: center;
+	overflow: hidden;
+	padding: 0.75rem;
+	min-height: 12rem;
+}
+
+.image-preview-canvas-lg {
+	min-height: 16rem;
+}
+
+.image-preview-canvas-md {
+	min-height: 12rem;
+}
+
+.image-preview-canvas-sm {
+	min-height: 9.5rem;
+}
+
+.image-preview-image {
+	width: 100%;
+	object-fit: contain;
+	border-radius: 0.75rem;
+	background: rgba(255, 255, 255, 0.55);
+}
+
+.image-preview-image-lg {
+	max-height: 24rem;
+}
+
+.image-preview-image-md {
+	max-height: 14rem;
+}
+
+.image-preview-image-sm {
+	max-height: 9rem;
+}
+
+.upload-zone {
+	position: relative;
+	border-radius: 1.25rem;
+	border: 1px dashed rgba(193, 140, 93, 0.6);
+	background:
+		radial-gradient(circle at 12% 10%, rgba(230, 220, 205, 0.5), transparent 38%),
+		radial-gradient(circle at 88% 85%, rgba(93, 112, 82, 0.14), transparent 42%),
+		rgba(255, 255, 255, 0.68);
+	overflow: hidden;
+	box-shadow: 0 12px 24px -18px rgba(93, 112, 82, 0.45);
+	transition: all 300ms ease;
+}
+
+.upload-zone:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 18px 30px -18px rgba(93, 112, 82, 0.45);
+	border-color: rgba(93, 112, 82, 0.65);
+}
+
+.upload-zone-input {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	cursor: pointer;
+	z-index: 3;
+}
+
+.upload-zone-content {
+	position: relative;
+	z-index: 2;
+	padding: 1rem;
+	display: grid;
+	gap: 0.6rem;
+}
+
+.upload-zone-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.8rem;
+	flex-wrap: wrap;
+}
+
+.upload-zone-badge {
+	display: inline-flex;
+	align-items: center;
+	height: 1.65rem;
+	padding: 0 0.65rem;
+	border-radius: 999px;
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	background: rgba(93, 112, 82, 0.12);
+	color: #415238;
+}
+
+.upload-zone-action {
+	font-size: 0.78rem;
+	font-weight: 700;
+	color: #6c6c60;
+}
+
+.upload-zone-title {
+	margin: 0;
+	font-size: 1rem;
+	font-weight: 800;
+	color: #2c2c24;
+}
+
+.upload-zone-meta {
+	margin: 0;
+	font-size: 0.82rem;
+	color: #78786c;
+}
+
+.upload-zone-fileline {
+	display: grid;
+	gap: 0.3rem;
+	padding-top: 0.1rem;
+}
+
+.upload-zone-filelabel {
+	font-size: 0.75rem;
+	font-weight: 700;
+	color: #7d7d72;
+}
+
+.upload-zone-filepill {
+	display: inline-flex;
+	max-width: 100%;
+	align-items: center;
+	padding: 0.45rem 0.7rem;
+	border-radius: 0.8rem;
+	background: rgba(240, 235, 229, 0.82);
+	border: 1px solid rgba(222, 216, 207, 0.88);
+	font-size: 0.82rem;
+	font-weight: 700;
+	color: #4a4a40;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+	.organic-section {
+		padding-top: 6rem;
+	}
+
+	.organic-btn {
+		width: 100%;
+	}
+}

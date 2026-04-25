@@ -6,6 +6,8 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
+        fraunces: ['Fraunces', 'serif'],
+        nunito: ['Nunito', 'sans-serif'],
         inter: ['Inter', 'sans-serif'],
         mono: ['Roboto Mono', 'monospace'],
       },

@@ -1,15 +1,10 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import Home from './pages/Home.vue'
-import Pricing from './pages/Pricing.vue'
-import Customers from './pages/Customers.vue'
-import Blog from './pages/Blog.vue'
-import BlogPost from './pages/BlogPost.vue'
-import Documentation from './pages/Documentation.vue'
-import Support from './pages/Support.vue'
-import Apps from './pages/Apps.vue'
-import SignIn from './pages/SignIn.vue'
-import SignUp from './pages/SignUp.vue'
-import ResetPassword from './pages/ResetPassword.vue'
+import ChestAuth from './pages/ChestAuth.vue'
+import ChestClassification from './pages/ChestClassification.vue'
+import ChestSegmentation from './pages/ChestSegmentation.vue'
+import ChestReport from './pages/ChestReport.vue'
+import ChestRecords from './pages/ChestRecords.vue'
+import PageNotFound from './pages/PageNotFound.vue'
 
 const routerHistory = createWebHistory()
 
@@ -27,47 +22,31 @@ const router = createRouter({
   routes: [
     {
       path: '/',
-      component: Home
+      redirect: '/auth'
     },
     {
-      path: '/pricing',
-      component: Pricing
+      path: '/auth',
+      component: ChestAuth
     },
     {
-      path: '/customers',
-      component: Customers
-    },    
-    {
-      path: '/blog',
-      component: Blog
+      path: '/classification',
+      component: ChestClassification
     },
     {
-      path: '/blog-post',
-      component: BlogPost
+      path: '/segmentation',
+      component: ChestSegmentation
     },
     {
-      path: '/documentation',
-      component: Documentation
+      path: '/report',
+      component: ChestReport
     },
     {
-      path: '/support',
-      component: Support
+      path: '/records',
+      component: ChestRecords
     },
     {
-      path: '/apps',
-      component: Apps
-    },    
-    {
-      path: '/signin',
-      component: SignIn
-    },
-    {
-      path: '/signup',
-      component: SignUp
-    },
-    {
-      path: '/reset-password',
-      component: ResetPassword
+      path: '/:pathMatch(.*)*',
+      component: PageNotFound
     }
   ]
 })
