@@ -3,7 +3,9 @@ import ChestAuth from './pages/ChestAuth.vue'
 import ChestClassification from './pages/ChestClassification.vue'
 import ChestClassificationResult from './pages/ChestClassificationResult.vue'
 import ChestSegmentation from './pages/ChestSegmentation.vue'
+import ChestSegmentationResult from './pages/ChestSegmentationResult.vue'
 import ChestReport from './pages/ChestReport.vue'
+import ChestReportResult from './pages/ChestReportResult.vue'
 import ChestRecords from './pages/ChestRecords.vue'
 import PageNotFound from './pages/PageNotFound.vue'
 
@@ -42,8 +44,16 @@ const router = createRouter({
       component: ChestSegmentation
     },
     {
+      path: '/segmentationresult',
+      component: ChestSegmentationResult
+    },
+    {
       path: '/report',
       component: ChestReport
+    },
+    {
+      path: '/reportresult',
+      component: ChestReportResult
     },
     {
       path: '/records',

@@ -1,10 +1,14 @@
 <script setup>
-import { computed, onMounted, ref } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import PageFrame from '../partials/chest/PageFrame.vue';
-import { isLoggedIn } from '../utils/chestApi';
+import { classifyImage, isLoggedIn } from '../utils/chestApi';
 
 const router = useRouter();
+const selectedFile = ref(null);
+const previewUrl = ref('https://file.upchh.cn/uploads/cxr-class/69eb8dfab86ad_efd664f2-0666-4422-9408-3ea22c3e2e34.png');
+const loading = ref(false);
+const errorMessage = ref('');
 const result = ref({
   classification_id: 1777037881692010,
   user_id: 1777037881692,
@@ -33,11 +37,49 @@ onMounted(() => {
   }
 });
 
-const previewUrl = computed(() => result.value?.image_url || '');
+onBeforeUnmount(() => {
+  if (previewUrl.value && previewUrl.value.startsWith('blob:')) {
+    URL.revokeObjectURL(previewUrl.value);
+  }
+});
+
+function onSelectFile(event) {
+  const file = event.target.files?.[0];
+  result.value = null;
+  errorMessage.value = '';
+
+  if (!file) {
+    selectedFile.value = null;
+    previewUrl.value = '';
+    return;
+  }
+
+  selectedFile.value = file;
+  if (previewUrl.value && previewUrl.value.startsWith('blob:')) {
+    URL.revokeObjectURL(previewUrl.value);
+  }
+  previewUrl.value = URL.createObjectURL(file);
+}
+
+async function runInference() {
+  if (!selectedFile.value) {
+    errorMessage.value = '请先上传一张胸部X光图像。';
+    return;
+  }
+
+  loading.value = true;
+  errorMessage.value = '';
+  try {
+    result.value = await classifyImage(selectedFile.value);
+  } catch (error) {
+    errorMessage.value = error.message || '分类推理失败，请稍后重试。';
+  } finally {
+    loading.value = false;
+  }
+}
 
 const probabilities = computed(() => {
   if (!result.value) return [];
-
   return [
     {
       label: 'Normal',
@@ -102,14 +144,36 @@ function asPercent(value) {
 <template>
   <PageFrame
     title="胸部X光分类"
-    subtitle="该页面用于展示固定的分类结果样例，默认直接显示已完成推理的预览和分类结果。"
+    subtitle="上传图像后点击推理，系统将调用分类接口并展示三类概率与最终分类结果。"
   >
     <div class="grid gap-6 lg:grid-cols-2">
       <article class="organic-card organic-asym-1 p-6 md:p-8">
-        <h2 class="text-2xl text-[#2C2C24]">分类结果</h2>
-        <p class="mt-2 text-[#78786C]">页面默认展示已完成推理状态，不包含上传过程和推理中的状态提示。</p>
+        <h2 class="text-2xl text-[#2C2C24]">上传与推理</h2>
+        <p class="mt-2 text-[#78786C]">支持常见图片格式。上传后先本地预览，不立即请求后端。</p>
 
-        <div class="mt-6 rounded-[1.5rem] bg-[#F0EBE5]/65 p-5">
+        <div class="mt-5 space-y-4">
+          <div class="upload-zone">
+            <input id="classification-upload" class="upload-zone-input" type="file" accept="image/*" @change="onSelectFile">
+            <div class="upload-zone-content">
+              <div class="upload-zone-top">
+                <span class="upload-zone-badge">X-Ray Upload</span>
+                <span class="upload-zone-action">点击或拖拽到这里上传</span>
+              </div>
+              <p class="upload-zone-title">上传胸部X光图像</p>
+              <p class="upload-zone-meta">推荐 PNG/JPG/JPEG，系统会按原始比例展示。</p>
+              <div class="upload-zone-fileline">
+                <span class="upload-zone-filelabel">当前文件</span>
+                <span class="upload-zone-filepill">{{ selectedFile ? selectedFile.name : 'a22c3e2e34.png' }}</span>
+              </div>
+            </div>
+          </div>
+          <button class="organic-btn organic-btn-primary" @click="runInference" :disabled="loading">
+            {{ loading ? '推理中...' : '开始分类推理' }}
+          </button>
+          <p v-if="errorMessage" class="rounded-2xl p-3 text-sm bg-[#A85448]/10 text-[#A85448]">{{ errorMessage }}</p>
+        </div>
+
+        <div v-if="result" class="mt-6 rounded-[1.5rem] bg-[#F0EBE5]/65 p-5">
           <p class="text-sm text-[#78786C]">最终结果</p>
           <p class="text-2xl font-extrabold text-[#355030] mt-1">{{ result.final_result }}</p>
 
@@ -159,7 +223,7 @@ function asPercent(value) {
         <div class="mt-5 image-preview-shell min-h-[18rem] p-4 md:p-5">
           <div class="image-preview-canvas image-preview-canvas-lg">
             <img v-if="previewUrl" :src="previewUrl" alt="X光预览图" class="image-preview-image image-preview-image-lg">
-            <p v-else class="text-[#78786C]">暂无图像预览</p>
+            <p v-else class="text-[#78786C]">请选择胸部X光图像</p>
           </div>
           <p class="mt-3 text-xs text-[#78786C]">预览按原始比例展示，不会被异形容器裁切。</p>
         </div>

@@ -2,15 +2,15 @@
   {
     "segmentation_id": 1777037882692001,
     "user_id": 1777037881692,
-    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec795339f01_279_test_1_.png",
-    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7954decfe_279_test_1__mask.png",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7937efaad_364_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7938a7219_364_test_1__mask.png",
     "created_at": "2026-04-25T16:20:37+08:00"
   },
   {
     "segmentation_id": 1777037882692002,
     "user_id": 1777037881692,
-    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7937efaad_364_test_1_.png",
-    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7938a7219_364_test_1__mask.png",
+    "image_url": "https://file.upchh.cn/uploads/cxr-segment/69ec795339f01_279_test_1_.png",
+    "output_url": "https://file.upchh.cn/uploads/cxr-segment/69ec7954decfe_279_test_1__mask.png",
     "created_at": "2026-04-25T16:20:08+08:00"
   },
   {

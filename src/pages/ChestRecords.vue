@@ -191,7 +191,7 @@ function onCardKeydown(event, item) {
                 <p class="text-[0.76rem] uppercase tracking-[0.14em] text-[#78786C] font-extrabold">Segmentation</p>
                 <p class="text-sm text-[#4A4A40] mt-1 truncate">时间：{{ formatTime(item.created_at) }}</p>
               </div>
-              <span class="seg-id-pill">#{{ getRecordId(item) }}</span>
+              <!-- <span class="seg-id-pill">#{{ getRecordId(item) }}</span> -->
             </header>
 
             <div class="mt-4 grid gap-3 md:grid-cols-2">
